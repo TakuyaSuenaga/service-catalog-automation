@@ -1,0 +1,8 @@
+Name: "v1"
+Description: "Initial version of data collection middleware for EC2 instance creation from AMI templates"
+Active: true
+Source:
+  Provider: "S3"
+  Configuration:
+    BucketName: "service-catalog-factory-template-897729135795"
+    S3ObjectKey: "products/data-collection-middleware/v1/product.zip"
